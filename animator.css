@@ -6,3 +6,4 @@
 
 .timeline{display:flex;align-items:center;gap:12px;background:#17212d;color:#a2aec4;border-top:1px solid #354052;padding:11px 16px;font-size:8px;letter-spacing:.7px}.timeline input{flex:1;min-width:60px;accent-color:#b79ae6;height:14px;cursor:pointer}.timeline span:last-child{min-width:48px;text-align:right}@media(max-width:680px){.timeline span:first-child{display:none}}
 .gravity-active{cursor:crosshair}.gravity-help{font-size:10px;line-height:1.6;color:#7b846e;margin:2px 0 12px}.gravity-strength{display:flex;flex-direction:column;gap:8px;color:#68765e;font-size:10px}.gravity-strength input{accent-color:#94709d;width:100%;cursor:pointer}.gravity-panel>.action{margin-top:12px}
+.game-panel .action{width:100%;margin-top:8px}.game-panel .action:first-of-type{background:#334b40;color:#fff}#game-status{display:block;color:#57624e;font-size:10px;line-height:1.8;margin-top:12px;padding:10px;background:#e4e8d9;border-radius:5px}
